@@ -1,0 +1,7 @@
+"VMenuId","HMenuId","VMenuValue","VMenuTitle","VMenuDescription","Active"
+"1","1","AssignTenant","Assign Tenant","Assign the location to a tenant","False"
+"2","1","DeleteLocation","Delete Location","Delete Location","False"
+"3","3","EditUser","Edit User","Edit User","True"
+"4","1","DeleteLocation","Delete Location","Delete Location","False"
+"5","3","DeleteUser","Delete User","Delete User","True"
+"6","1","xRentCollect","Rent Collection","Rent Collect entry","True"

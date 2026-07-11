@@ -1,0 +1,4 @@
+"PaymentIntervalId","PaymentIntervalName","Quantity","Unit"
+"1","Weekly","7","Day"
+"2","Fortnightly","14","Day"
+"3","Monthly","1","Month"

@@ -1,0 +1,6 @@
+"HMenuId","HMenuTitle","HMenuDescription","URL","Active"
+"1","Location","Manage Location","ManageLocation.aspx","True"
+"2","Tenant","Manage Tenanat","ManageTenant.aspx","True"
+"3","User","Manage User","ManageUser.aspx","True"
+"4","Report","Various Reports","Report.aspx","False"
+"5","Admin","System Administration","Admin.aspx","True"

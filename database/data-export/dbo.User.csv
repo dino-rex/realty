@@ -1,0 +1,3 @@
+"UserId","LoginId","FirstName","LastName","Pwd","Salt","Status","RoleId","PhoneNumber","LastUpdated","LastUpdatedBy","CreatedDate","CreatedBy","LastLogin"
+"1","phil","Phil","Lau","427D97321AC0F9BAE7842DD0F9E6839DF9A31E0A","jqE=","1","3"," ","2/01/2009 9:16:09 AM","2","14/09/2008 12:00:00 AM","1","23/06/2026 11:34:41 PM"
+"2","sandy","Sandy","Huang","F6FA36FFD56F11AAE36336A6D0A5D5AB21A759E8","xaM=","1","3"," ","8/10/2008 10:09:45 PM","1","14/09/2008 12:00:00 AM","1","2/01/2009 9:14:48 AM"
